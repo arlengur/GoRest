@@ -1,0 +1,62 @@
+###
+GET http://localhost:8080/
+
+###
+GET http://localhost:8080/properties
+
+> {%
+client.test("Request executed successfully", function() {
+  client.assert(response.status === 200, "Response status is not 200");
+});
+%}
+
+###
+GET http://localhost:8080/properties/1
+
+> {%
+client.test("Request executed successfully", function() {
+  client.assert(response.status === 200, "Response status is not 200");
+});
+%}
+
+###
+GET http://localhost:8080/properties/4
+
+> {%
+client.test("Request executed successfully", function() {
+  client.assert(response.status === 404, "Response status is not 404");
+});
+%}
+
+###
+GET http://localhost:8080/properties/minPrice/2055
+
+###
+GET http://localhost:8080/properties/minPrice/2056
+
+###
+GET http://localhost:8080/properties/maxPrice/2055
+
+###
+GET http://localhost:8080/properties/maxPrice/2056
+
+###
+GET http://localhost:8080/properties/minRoi/9
+
+###
+GET http://localhost:8080/properties/minRoi/10
+
+###
+GET http://localhost:8080/properties/location/location
+
+###
+GET http://localhost:8080/properties/location/location
+
+###
+GET http://localhost:8080/properties/ascPrice
+
+###
+GET http://localhost:8080/properties/descPrice
+
+###
+GET http://localhost:8080/properties/descRoi

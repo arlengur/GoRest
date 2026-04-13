@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "ETH/USD",
+    "priceUSD": 2055.33,
+    "priceETH": 2055.5,
+    "location": "location",
+    "roi": 9.09,
+    "fundedPercent": 0.01,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "title": "ETH/USD",
+    "priceUSD": 2055.33,
+    "priceETH": 2075.5,
+    "location": "location",
+    "roi": 10.09,
+    "fundedPercent": 0.01,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "title": "ETH/USD",
+    "priceUSD": 2055.33,
+    "priceETH": 2065.5,
+    "location": "location",
+    "roi": 9.09,
+    "fundedPercent": 0.01,
+    "status": "active"
+  }
+]
